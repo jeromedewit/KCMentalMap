@@ -158,7 +158,7 @@ sp = explode_col(sel, "locations", "place").merge(
 with tab_map:
     c1, c2, c3 = st.columns(3)
     basemap = c1.selectbox("Basemap / 배경지도",
-                           ["OpenStreetMap", "Esri.NatGeoWorldMap", "Stadia.AlidadeSmoothDark", "TopPlusOpen.Color"])
+                           ["OpenStreetMap", "Esri.NatGeoWorldMap", "TopPlusOpen.Color"])
     mode = c2.radio("Display / 표시", ["Markers + clusters", "Heatmap", "Song routes"],
                     horizontal=False)
     scale = c3.slider("Marker Scale / 마커 크기", 1, 10, 4)
