@@ -2,3 +2,6 @@
 pandas==2.3.3
 folium==1.0.0
 networkx==3.6.1
+streamlit_folium==0.28.1
+pyvis==0.3.2
+plotly==7.2.0
