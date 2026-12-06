@@ -339,3 +339,6 @@ with logo2:
 with logo3:
     with st.container(horizontal_alignment="center"):
         st.image(str(assets_dir / "AKS_logo.png"), width=300)
+
+st.divider()
+st.caption("© 2026 Jerôme De Wit. All rights reserved.")
