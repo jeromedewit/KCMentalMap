@@ -1,0 +1,4 @@
+# Web app dependencies
+pandas==2.3.3
+folium==1.0.0
+networkx==3.6.1
